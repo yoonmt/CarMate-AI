@@ -1,0 +1,54 @@
+{
+  "현대자동차": [
+    "hyundai.com",
+    "www.hyundai.com",
+    "ownersmanual.hyundai.com"
+  ],
+  "기아": [
+    "kia.com",
+    "www.kia.com",
+    "ownersmanual.kia.com"
+  ],
+  "제네시스": [
+    "genesis.com",
+    "www.genesis.com",
+    "ownersmanual.genesis.com"
+  ],
+  "kgm": [
+    "kg-mobility.com",
+    "m.kg-mobility.com",
+    "www.kg-mobility.com"
+  ],
+  "르노코리아": [
+    "renault.co.kr",
+    "www.renault.co.kr",
+    "cdn.renault.co.kr"
+  ],
+  "쉐보레": [
+    "chevrolet.co.kr",
+    "www.chevrolet.co.kr"
+  ],
+  "lexus": [
+    "lexus.co.kr",
+    "www.lexus.co.kr",
+    "new.lexus.co.kr"
+  ],
+  "toyota": [
+    "toyota.co.kr",
+    "www.toyota.co.kr"
+  ],
+  "volvo": [
+    "volvocars.com",
+    "www.volvocars.com"
+  ],
+  "byd": [
+    "bydauto.kr",
+    "www.bydauto.kr"
+  ],
+  "tesla": [
+    "www.tesla.com"
+  ],
+  "polestar": [
+    "www.polestar.com"
+  ]
+}

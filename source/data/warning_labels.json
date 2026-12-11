@@ -1,0 +1,247 @@
+{
+  "scope": "CN7 2025 경고등·표시등 표본 13종. 분류 지원 8종. 명시된 색상과 합성 이미지 관례 색상을 분리.",
+  "labels": [
+    {
+      "id": "OIL",
+      "name": "엔진 오일 압력 경고등",
+      "model_enabled": true,
+      "prompt": "spouted oil can with a drop",
+      "visual_features": "오일 주전자 모양과 끝의 방울",
+      "manual_colors": [],
+      "synthetic_palette": "red",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 87,
+        "printed_page": "4-11",
+        "hint": "엔진 오일 압력 경고등"
+      },
+      "similar_ids": [
+        "ENGINE"
+      ]
+    },
+    {
+      "id": "CHARGE",
+      "name": "충전 경고등",
+      "model_enabled": true,
+      "prompt": "rectangular battery with plus and minus terminals",
+      "visual_features": "직사각형 배터리와 +/− 단자",
+      "manual_colors": [],
+      "synthetic_palette": "red",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 87,
+        "printed_page": "4-11",
+        "hint": "충전 경고등"
+      },
+      "similar_ids": []
+    },
+    {
+      "id": "ENGINE",
+      "name": "엔진 경고등",
+      "model_enabled": true,
+      "prompt": "outline of a car engine block with side protrusions",
+      "visual_features": "돌출부가 있는 엔진 블록 윤곽",
+      "manual_colors": [],
+      "synthetic_palette": "amber",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 87,
+        "printed_page": "4-11",
+        "hint": "엔진 경고등"
+      },
+      "similar_ids": [
+        "OIL"
+      ]
+    },
+    {
+      "id": "TPMS",
+      "name": "저압 타이어 경고등",
+      "model_enabled": true,
+      "prompt": "horseshoe tire cross section with an exclamation mark",
+      "visual_features": "위가 열린 타이어 단면과 느낌표",
+      "manual_colors": [],
+      "synthetic_palette": "amber",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 87,
+        "printed_page": "4-11",
+        "hint": "TPMS 경고등"
+      },
+      "similar_ids": [
+        "BRAKE",
+        "MASTER"
+      ]
+    },
+    {
+      "id": "BRAKE",
+      "name": "브레이크 경고등",
+      "model_enabled": true,
+      "prompt": "exclamation mark in a closed circle with parentheses",
+      "visual_features": "완전히 닫힌 원과 괄호 안 느낌표",
+      "manual_colors": [],
+      "synthetic_palette": "red",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 85,
+        "printed_page": "4-9",
+        "hint": "브레이크 경고등"
+      },
+      "similar_ids": [
+        "TPMS",
+        "ABS",
+        "EPB"
+      ]
+    },
+    {
+      "id": "ABS",
+      "name": "ABS 경고등",
+      "model_enabled": true,
+      "prompt": "letters ABS inside a circle with parentheses",
+      "visual_features": "원과 괄호 안 ABS 문자",
+      "manual_colors": [],
+      "synthetic_palette": "amber",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 86,
+        "printed_page": "4-10",
+        "hint": "ABS 경고등"
+      },
+      "similar_ids": [
+        "BRAKE",
+        "EPB"
+      ]
+    },
+    {
+      "id": "FUEL",
+      "name": "연료 부족 경고등",
+      "model_enabled": true,
+      "prompt": "fuel dispenser with a hose on the right",
+      "visual_features": "주유기 본체와 옆 호스",
+      "manual_colors": [],
+      "synthetic_palette": "amber",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 86,
+        "printed_page": "4-10",
+        "hint": "연료 부족 경고등"
+      },
+      "similar_ids": []
+    },
+    {
+      "id": "MASTER",
+      "name": "통합 경고등",
+      "model_enabled": true,
+      "prompt": "upright triangle with an exclamation mark",
+      "visual_features": "삼각형과 느낌표",
+      "manual_colors": [],
+      "synthetic_palette": "amber",
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 89,
+        "printed_page": "4-13",
+        "hint": "통합 경고등"
+      },
+      "similar_ids": [
+        "TPMS",
+        "BRAKE"
+      ]
+    },
+    {
+      "id": "EPB",
+      "name": "전자식 파킹 브레이크 경고등",
+      "model_enabled": false,
+      "prompt": "letters EPB",
+      "visual_features": "EPB 문자",
+      "manual_colors": [],
+      "synthetic_palette": null,
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 88,
+        "printed_page": "4-12",
+        "hint": "EPB 경고등"
+      },
+      "similar_ids": [
+        "BRAKE",
+        "ABS"
+      ]
+    },
+    {
+      "id": "AUTO_HOLD",
+      "name": "자동 정차 기능 표시등",
+      "model_enabled": false,
+      "prompt": "text AUTO HOLD on two lines",
+      "visual_features": "AUTO HOLD 문자",
+      "manual_colors": [
+        "white",
+        "green",
+        "amber"
+      ],
+      "synthetic_palette": null,
+      "color_source": "manual_text",
+      "source": {
+        "pdf_page": 88,
+        "printed_page": "4-12",
+        "hint": "AUTO HOLD"
+      },
+      "similar_ids": [
+        "EPB"
+      ]
+    },
+    {
+      "id": "LPG_OVER",
+      "name": "과충전 경고등",
+      "model_enabled": false,
+      "prompt": "LPG overfill warning lamp",
+      "visual_features": "LPG 관련 과충전 표시, 형상 자동 판정 범위 밖",
+      "manual_colors": [
+        "red"
+      ],
+      "synthetic_palette": null,
+      "color_source": "manual_text",
+      "source": {
+        "pdf_page": 86,
+        "printed_page": "4-10",
+        "hint": "과충전 경고등"
+      },
+      "similar_ids": [
+        "FUEL"
+      ]
+    },
+    {
+      "id": "ESC",
+      "name": "차체자세 제어 장치 작동 표시등",
+      "model_enabled": false,
+      "prompt": "car with two wavy skid trails",
+      "visual_features": "차량과 굽은 미끄럼 궤적",
+      "manual_colors": [],
+      "synthetic_palette": null,
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 90,
+        "printed_page": "4-14",
+        "hint": "작동 표시등"
+      },
+      "similar_ids": [
+        "ESC_OFF"
+      ]
+    },
+    {
+      "id": "ESC_OFF",
+      "name": "차체자세 제어 장치 작동 정지 표시등",
+      "model_enabled": false,
+      "prompt": "car with skid trails and OFF lettering",
+      "visual_features": "미끄럼 궤적 기호와 OFF 문자",
+      "manual_colors": [],
+      "synthetic_palette": null,
+      "color_source": "color_not_explicit",
+      "source": {
+        "pdf_page": 90,
+        "printed_page": "4-14",
+        "hint": "작동 정지 표시등"
+      },
+      "similar_ids": [
+        "ESC"
+      ]
+    }
+  ]
+}

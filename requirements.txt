@@ -1,0 +1,13 @@
+streamlit==1.51.0
+playwright==1.55.0
+onnxruntime==1.23.2
+tokenizers==0.23.3
+Pillow==12.3.0
+psutil==7.2.2
+pypdf==6.21.4
+pdfplumber==0.11.9
+jsonschema==4.26.0
+safetensors==0.8.0
+
+scipy==1.17.1
+numpy==2.4.6

@@ -1,0 +1,17 @@
+{
+  "preflight_required_bytes": 5121662976,
+  "in_run_floor_bytes": 3221225472,
+  "before_request_available_bytes": 6760493056,
+  "ui_elapsed_s": 10.019,
+  "status": "COMPLETED",
+  "physical_page": 121,
+  "printed_page": "5-9",
+  "lines": [
+    35,
+    38
+  ],
+  "sampled_model_process_elapsed_s": 7.825,
+  "sampled_model_min_available_bytes": 4969799680,
+  "in_run_samples": 131,
+  "sample_interval_target_ms": 50
+}
