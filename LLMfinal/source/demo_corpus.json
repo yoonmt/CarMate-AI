@@ -1,0 +1,77 @@
+{
+  "source_file": "모래길 X1 · 자체 작성 가상 차량 안내서",
+  "chunks": [
+    {
+      "chunk_id": "d1",
+      "title": "주차 보조",
+      "section": "후진 보조",
+      "text": "후진 화면은 기어를 R에 놓으면 표시됩니다. 화면의 노란 안내선은 차체 너비를 가늠하는 표시입니다.",
+      "chapter": "가상 차량 기능",
+      "kind": "manual_text",
+      "pdf_page": 1,
+      "printed_page": "X-1",
+      "manual_id": "sandroad-x1",
+      "origin": "synthetic"
+    },
+    {
+      "chunk_id": "d2",
+      "title": "주차 보조 종료",
+      "section": "카메라 끄기",
+      "text": "후진 화면은 기어를 P로 옮기면 닫힙니다. 화면이 흐리면 가상의 카메라 관리 메뉴를 열 수 있습니다.",
+      "chapter": "가상 차량 기능",
+      "kind": "manual_text",
+      "pdf_page": 2,
+      "printed_page": "X-2",
+      "manual_id": "sandroad-x1",
+      "origin": "synthetic"
+    },
+    {
+      "chunk_id": "d3",
+      "title": "자동 조명",
+      "section": "헤드램프",
+      "text": "조명 스위치를 AUTO에 두면 모래길 X1이 주변 밝기에 맞춰 전조등을 켭니다. 조명 설정은 차량 설정 메뉴에 있습니다.",
+      "chapter": "가상 차량 기능",
+      "kind": "manual_text",
+      "pdf_page": 3,
+      "printed_page": "X-3",
+      "manual_id": "sandroad-x1",
+      "origin": "synthetic"
+    },
+    {
+      "chunk_id": "d4",
+      "title": "타이어 모니터",
+      "section": "계기판",
+      "text": "타이어 공기압 상태는 계기판의 타이어 정보 화면에서 볼 수 있습니다. 화면을 열려면 계기판 메뉴에서 타이어 정보를 선택합니다.",
+      "chapter": "가상 차량 기능",
+      "kind": "manual_text",
+      "pdf_page": 4,
+      "printed_page": "X-4",
+      "manual_id": "sandroad-x1",
+      "origin": "synthetic"
+    },
+    {
+      "chunk_id": "d5",
+      "title": "충전 예약",
+      "section": "가상 충전",
+      "text": "예약 충전 시작 시각은 에너지 메뉴에서 바꿉니다. 변경한 시각은 저장 버튼을 눌러 적용합니다.",
+      "chapter": "가상 차량 기능",
+      "kind": "manual_text",
+      "pdf_page": 5,
+      "printed_page": "X-5",
+      "manual_id": "sandroad-x1",
+      "origin": "synthetic"
+    },
+    {
+      "chunk_id": "d6",
+      "title": "경고 표시",
+      "section": "모래길 X1 안내",
+      "text": "가상 엔진 모양의 시험 아이콘은 계기판 표시 시험을 나타냅니다. 이 시험 표시는 실제 차량 고장 정보를 의미하지 않습니다.",
+      "chapter": "가상 차량 기능",
+      "kind": "manual_text",
+      "pdf_page": 6,
+      "printed_page": "X-6",
+      "manual_id": "sandroad-x1",
+      "origin": "synthetic"
+    }
+  ]
+}

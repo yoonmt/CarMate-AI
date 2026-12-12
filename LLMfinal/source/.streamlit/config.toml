@@ -1,0 +1,43 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 20
+disconnectedSessionTTL = 120
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#00585f"
+backgroundColor = "#eff4f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#14253d"
+font = "sans serif"
+borderColor = "#60768a"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#00585f"
+backgroundColor = "#eff4f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#14253d"
+borderColor = "#60768a"
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eff4f7"
+
+[theme.dark]
+primaryColor = "#8ce5ea"
+backgroundColor = "#142431"
+secondaryBackgroundColor = "#1d303d"
+textColor = "#f1f5f9"
+borderColor = "#8297a8"
+
+[theme.dark.sidebar]
+backgroundColor = "#192c3c"
+secondaryBackgroundColor = "#1d303d"
+
+[client]
+showErrorDetails = "none"

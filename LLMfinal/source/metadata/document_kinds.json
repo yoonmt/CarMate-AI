@@ -1,0 +1,40 @@
+{
+  "owner_manual": [
+    "owner",
+    "rag",
+    "warning",
+    "maintenance"
+  ],
+  "owner_manual_chapter": [
+    "rag"
+  ],
+  "owner_manual_intro_chapter": [
+    "rag"
+  ],
+  "owner_manual_driving_chapter": [
+    "rag"
+  ],
+  "owner_manual_instruments_chapter": [
+    "rag",
+    "warning",
+    "warning_chapter"
+  ],
+  "maintenance_chapter": [
+    "rag",
+    "maintenance",
+    "maintenance_chapter"
+  ],
+  "maintenance_manual": [
+    "rag",
+    "maintenance"
+  ],
+  "multimedia": [],
+  "infotainment": [],
+  "warranty": [],
+  "supplement": [],
+  "index": [],
+  "index_chapter": [],
+  "quick_guide": [],
+  "web_or_pending": []
+}
+

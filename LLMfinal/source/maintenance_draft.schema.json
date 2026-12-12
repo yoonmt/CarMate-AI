@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "vehicle_profile_id",
+    "maintenance_item",
+    "current_odometer_km",
+    "last_service_odometer_km",
+    "last_service_date",
+    "driving_condition",
+    "service_type"
+  ],
+  "properties": {
+    "vehicle_profile_id": {
+      "const": "demo_vehicle"
+    },
+    "maintenance_item": {
+      "enum": [
+        null,
+        "fixture"
+      ]
+    },
+    "current_odometer_km": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "last_service_odometer_km": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "last_service_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "driving_condition": {
+      "enum": [
+        null,
+        "normal",
+        "severe"
+      ]
+    },
+    "service_type": {
+      "enum": [
+        null,
+        "replace",
+        "inspect"
+      ]
+    }
+  }
+}

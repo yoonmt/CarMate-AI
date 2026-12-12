@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "vehicles": [
+    {
+      "vehicle_id": "D001",
+      "manufacturer_id": "현대자동차",
+      "manufacturer": "현대자동차",
+      "model": "아반떼"
+    },
+    {
+      "vehicle_id": "D003",
+      "manufacturer_id": "현대자동차",
+      "manufacturer": "현대자동차",
+      "model": "쏘나타"
+    },
+    {
+      "vehicle_id": "candidate_toyota_camry",
+      "manufacturer_id": "toyota",
+      "manufacturer": "Toyota",
+      "model": "Camry"
+    }
+  ],
+  "profiles": [
+    {
+      "vehicle_profile_id": "CN7-2025-1",
+      "vehicle_id": "D001",
+      "manufacturer_id": "현대자동차",
+      "generation_id": "cn7",
+      "model_year": 2025,
+      "market": "KR",
+      "powertrain_id": "ice",
+      "engine_id": "smartstream_g1_6",
+      "transmission_id": "ivt",
+      "engine_label": "Smartstream G1.6",
+      "transmission_label": "IVT"
+    },
+    {
+      "vehicle_profile_id": "CN7-2025-2",
+      "vehicle_id": "D001",
+      "manufacturer_id": "현대자동차",
+      "generation_id": "cn7",
+      "model_year": 2025,
+      "market": "KR",
+      "powertrain_id": "ice",
+      "engine_id": "1_6_lpi",
+      "transmission_id": "6at",
+      "engine_label": "1.6 LPi",
+      "transmission_label": "6AT"
+    }
+  ],
+  "manual_links": [
+    {
+      "vehicle_profile_id": "CN7-2025-1",
+      "manual_id": "hyundai_cn7_2025",
+      "applicability_verified": true,
+      "official_evidence": [
+        "https://ownersmanual.hyundai.com/full_pdf/CN7/2025/ko_KR",
+        "https://www.hyundai.com/contents/repn-car/catalog/avante-2025-price.pdf"
+      ],
+      "sha256": "b197d45c76d9b1dbcc30cea739b9f33ed2e672cabc27f26ccfd5542aad518cff"
+    },
+    {
+      "vehicle_profile_id": "CN7-2025-2",
+      "manual_id": "hyundai_cn7_2025",
+      "applicability_verified": true,
+      "official_evidence": [
+        "https://ownersmanual.hyundai.com/full_pdf/CN7/2025/ko_KR",
+        "https://www.hyundai.com/contents/repn-car/catalog/avante-2025-price.pdf"
+      ],
+      "sha256": "b197d45c76d9b1dbcc30cea739b9f33ed2e672cabc27f26ccfd5542aad518cff"
+    }
+  ],
+  "manual_summaries": [
+    {
+      "manual_id": "hyundai_cn7_2025",
+      "sha256": "b197d45c76d9b1dbcc30cea739b9f33ed2e672cabc27f26ccfd5542aad518cff",
+      "document_kind": "owner_manual",
+      "manual_acquired": true
+    }
+  ],
+  "manufacturer_aliases": {},
+  "manufacturers": [],
+  "validations": []
+}
