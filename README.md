@@ -6,6 +6,14 @@ CarMate AI는 자동차 운전자가 **사진 속 표시가 무엇인지**, **�
 
 [설치 및 설정](docs/SETUP.md)
 
+### Project Ownership
+
+This was an individual academic project.
+
+### Repository Structure
+
+The root directory contains the original project. The `LLMfinal/` directory preserves the final academic submission, including the project code, report, presentation, and evaluation materials.
+
 ## 개발 배경과 목적
 
 계기판 표시의 이름을 모르면 공식 설명서를 갖고 있어도 필요한 항목을 찾기 어렵습니다. 사진에서 표시 후보를 찾고, 선택한 차량의 설명서와 관리 기록으로 이동하는 흐름을 연결했습니다.
